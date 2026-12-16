@@ -1,0 +1,13 @@
+# Garden is cold for ten minutes -> turn on the heater
+alias: Garden frost guard
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.garden_temperature
+    below: 3
+    for: "00:10:00"
+conditions: []
+actions:
+  - action: switch.turn_on
+    target:
+      entity_id: switch.garden_heater
+mode: single

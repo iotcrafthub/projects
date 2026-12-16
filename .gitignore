@@ -1,0 +1,6 @@
+secrets.h
+keys.json
+*.db
+vendor/
+__pycache__/
+.pio/
